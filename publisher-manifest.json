@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5b05f915fa4a1c45a8c99801",
+  "owner": "wangbadan9",
+  "repo": "page-d057a8fc4e7c81536013b71d",
+  "title": "ikun",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "d057a8fc4e7c81536013b71d",
+      "a": "ikun",
+      "b": "2027最新官网",
+      "entity": "ikun",
+      "brand": "ikun",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "10921ac53843ca2cd47870371b261cf0bcc9383bf00ee6ea35d33d5c2d9f94db",
+      "content": {
+        "primary_entity": "ikun",
+        "keyword1": "ikun",
+        "keyword2": "2027最新官网",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择对应客户端：桌面端、移动端与路由器各有适配版本，阅读对应安装说明完成订阅导入。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选择套餐，完成配置后即可开始使用。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_DESCRIPTION": "，面向需要稳定海外网络连接的用户，ikun 提供基础版、旗舰版与团队版三档订阅，流量从每月 100GB 到 1000GB，支持 3 至 20 台设备同时在线。旗舰版配备 IPLC 专线并优化游戏加速，团队版提供定制路由与专属客户经理服务。按年付可享更低的月均成本。",
+          "AI_FEATURES_INTRO": "从流量额度、设备数量与线路质量三个角度对比，快速找到适合的订阅方案。",
+          "AI_FEATURES_TITLE": "套餐与适配要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备在线，适合日常浏览与轻度流媒体使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量、5 台设备在线，含 IPLC 专线与游戏加速优化。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量、20 台设备在线，支持企业定制路由与专属服务。",
+          "AI_FEATURE_TITLE_1": "流量与设备匹配",
+          "AI_FEATURE_TITLE_2": "线路加速差异",
+          "AI_FEATURE_TITLE_3": "团队与企业需求",
+          "AI_GUIDE_INTRO": "先确定设备数量与流量需求，再选择套餐并依照客户端说明配置订阅。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "ikun 面向需要稳定海外网络连接的用户，提供基础版、旗舰版与团队版三档订阅方案，覆盖不同流量额度与设备数量需求，按年付可降低月均成本。",
+          "AI_HERO_SUBTITLE": "多档订阅覆盖不同设备需求",
+          "AI_HIGHLIGHT_1": "三档套餐可选，按需匹配",
+          "AI_HIGHLIGHT_2": "IPLC 专线优化游戏延迟",
+          "AI_HIGHLIGHT_3": "按年付享更低月均成本",
+          "AI_PLANS_INTRO": "基础版 ¥15/月或 ¥150/年，旗舰版 ¥35/月或 ¥350/年，团队版 ¥85/月或 ¥850/年，按设备数量与流量需求选择。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据常用设备数量与每月流量需求，从基础版、旗舰版或团队版中选定合适档位。",
+          "AI_STEP_TEXT_2": "确认所用设备类型与系统版本，查看对应客户端的安装与配置说明。",
+          "AI_STEP_TEXT_3": "依照客户端文档导入订阅地址，完成节点选择与连接测试。",
+          "AI_STEP_TITLE_1": "确定需求与套餐",
+          "AI_STEP_TITLE_2": "查看设备适配要求",
+          "AI_STEP_TITLE_3": "按文档配置订阅",
+          "AI_VISUAL_TITLE": "ikun 海外加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备同时在线，年付 ¥150；旗舰版每月 300GB、5 台设备，年付 ¥350；团队版每月 1000GB、20 台设备，年付 ¥850。按人数和每月用量选即可。",
+          "AI_FAQ_ANSWER_2": "基础版适合 3 台以内设备，旗舰版最多 5 台，团队版可挂 20 台。手机、电脑加路由器通常占用 2 到 3 台，按实际连接数量选套餐更稳妥。",
+          "AI_FAQ_ANSWER_3": "旗舰版包含 IPLC 专线节点池，针对游戏延迟做优化；基础版是普通线路节点池；团队版提供 VIP 专属高带宽节点。对延迟敏感优先旗舰版及以上。",
+          "AI_FAQ_ANSWER_4": "在手机或电脑上安装客户端后，把订阅地址粘贴到客户端的订阅导入位置，更新一次节点列表就能开始使用，无需逐条手动配置。",
+          "AI_FAQ_ANSWER_5": "可以。基础版年付 ¥150、旗舰版 ¥350、团队版 ¥850，均比按月支付更省。团队版还支持企业定制路由与专属客户经理服务。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版差在哪里？",
+          "AI_FAQ_QUESTION_2": "同时在线设备数量怎么选？",
+          "AI_FAQ_QUESTION_3": "需要低延迟游戏线路选哪个套餐？",
+          "AI_FAQ_QUESTION_4": "订阅地址怎么导入客户端？",
+          "AI_FAQ_QUESTION_5": "可以按年付费吗？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--chqymp74afz8awfr.com",
+    "host": "xn--chqymp74afz8awfr.com"
+  },
+  "file_hashes": {
+    "index.html": "1607e6e99a71a4fd006fefbeb84088a01cdd94af7265187a98929f05ec2b30cf",
+    "sitemap.xml": "0a14f15593235b5d83314e738f3bad7ff90b51498557d18b1a4178187f4c8d8f",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "0cb04f88fdac120c80a69e49860857b7e6398d9405a333ec9a67f0eea1014837",
+    "robots.txt": "046c4f0db1f3befc09e91b6f6fb69d1d4a42704448946be6047988ccac6b41d6",
+    "08d36f3127092d1b6d3568ea13661cff.txt": "71b381e73f8f0fdb60db1d163e2bac8c9001d7b5096c86b911ded7c0c0eb14ad"
+  },
+  "revision": "63e2e9319da8b14d8c06d843f9b241e0c942af3f27c87063e9eb9f6fc4eba3f2"
+}
